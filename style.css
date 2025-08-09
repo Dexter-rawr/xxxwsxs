@@ -1,0 +1,64 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100%;
+  background: #f0f4f8;
+  color: #333;
+}
+
+/* Splash Screen Styles */
+#splash {
+  position: fixed;
+  inset: 0;
+  background: #0a84ff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Press Start 2P', cursive; /* Pixel font from Google Fonts */
+  font-size: 1.2rem;
+  text-align: center;
+  z-index: 9999;
+  transition: opacity 1s ease;
+}
+
+#splash-text {
+  max-width: 90%;
+  line-height: 1.5;
+}
+
+
+/* Pixel font import */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+
+
+header {
+  background: #0a84ff;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  padding: 1rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+footer {
+  background: #0a84ff;
+  color: white;
+  text-align: center;
+  padding: 0.5rem;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 0.5rem;
+  }
+}
